@@ -1,0 +1,13 @@
+# 2FA 备份与敏感文件（切勿提交到 Git）
+*backup*.json
+aura-2fa-backup-*.json
+*.env
+.env*
+
+# 构建产物与系统文件
+_site/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
